@@ -14,7 +14,7 @@
 
 - 內建 migrations - Django 框架自帶的 -> admin、auth、contenttypes、sessions 等 -> 這些在 Django 安裝時就存在，不會在你的專案中產生檔案
 
-- docker compose run web /bin/bash
+- docker compose run --rm web /bin/bash
 
 - pip list
 
