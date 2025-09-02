@@ -13,3 +13,11 @@
 - 你沒看到 migration 檔案被建立是因為你目前使用的是 Django 內建的 migrations，這些不是你自己建立的。
 
 - 內建 migrations - Django 框架自帶的 -> admin、auth、contenttypes、sessions 等 -> 這些在 Django 安裝時就存在，不會在你的專案中產生檔案
+
+- docker compose run web /bin/bash
+
+- pip list
+
+- pip show django
+
+- python --version
